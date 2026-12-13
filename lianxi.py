@@ -72,8 +72,8 @@ def reward_mechanism(ok,File_path3,File_path2):
 
 def main():
     home = os.path.expanduser("~") #获取用户家目录
-    ok = ["blue","yellow","red","green"]
     global ok
+    ok = ["blue","yellow","red","green"]
     c.print("欢迎来到口算1000练",style=f"{ok[1]}")
     c.print("正在加载核心资源,大约需要几分钟",style=f"{ok[1]}")
     time.sleep(5)
