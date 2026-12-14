@@ -148,7 +148,7 @@ def main():
                 c.print(f"你答错了,你最近的作业敷衍,正确答案是 {n3} ,我要对你进行严惩!")
                 punishment_mechanism(ok,File_path,File_path2,home,name,File_path3)
             if level >= 1000:
-                reward_mechanism(ok)    
+                reward_mechanism(ok,File_path3,File_path2)    
         except (ValueError,EOFError,KeyboardInterrupt):
             c.print("呀哈?你还敢造反!") 
             punishment_mechanism(ok,File_path,File_path2,home,name,File_path3)   
